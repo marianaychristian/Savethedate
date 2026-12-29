@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mariana y Christian//Save the Date//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mariana-christian-20270529@save-the-date
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Boda de Mariana y Christian
+LOCATION:Barranquilla\, Colombia
+DESCRIPTION:Save the Date. Invitacion formal proximamente.
+END:VEVENT
+END:VCALENDAR
