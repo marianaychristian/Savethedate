@@ -6,3 +6,29 @@
 .machine:before,.machine:after{position:absolute;left:50%;color:#c4ab72;font-size:34px;line-height:1;letter-spacing:-.18em;text-shadow:0 1px #756040,0 -1px #f9eac9;pointer-events:none}
 .machine:before{content:'❧ ❦ ☙';top:-8px;transform:translate(-50%,-50%)}.machine:after{content:'❧ ❦ ☙';bottom:-8px;transform:translate(-50%,50%) rotate(180deg)}
 .machine-inner{border-radius:30px 30px 25px 25px}.strip .photo{aspect-ratio:2}.after-print{margin-top:30px}.eyebrow{font-size:13px}.cover-date{font-size:14px}.cover-copy .eyebrow{font-size:12px}.calendar-options a{justify-content:center}
+
+/* V2: verde oliva, dorado y nombres en cursiva. */
+@font-face{font-family:"Nombres";src:url("assets/nombres.ttf") format("truetype");font-style:italic;font-weight:400;font-display:swap}
+:root{--forest:#56603a;--forest-dark:#3a4225;--cream:#f8f2e7;--gold:#b59a5e;--ink:#4b5432;--muted:#76664c;--gold-on-olive:#f2d798;--gold-on-paper:#8a6a2c}
+html{background:#3a4225}
+body{background:radial-gradient(ellipse at 50% 20%,#6b7547 0%,#535d36 44%,#3a4225 100%);background-attachment:fixed}
+.cover-copy h1,.machine-title,.details h2{font-family:"Nombres",Georgia,"Times New Roman",serif;font-style:italic;font-weight:400}
+.cover-copy h1,.cover-copy h1 span{color:var(--gold-on-olive)}
+.cover-copy h1{font-size:clamp(34px,9.4vw,48px);letter-spacing:-.035em;line-height:1}
+.machine-title,.machine-title i,.details h2,.details h2 span{color:var(--gold-on-paper)}
+.machine-title{font-size:clamp(26px,7.2vw,34px);line-height:1;letter-spacing:-.035em}
+.details h2{font-size:clamp(46px,12.6vw,62px);line-height:.92;letter-spacing:-.045em}
+.details h2 span{font-size:.65em}
+.seal{font-family:"Nombres",Georgia,serif;font-size:clamp(22px,6.6vw,31px);letter-spacing:-.075em}
+.seal-amp,.monogram span{font-size:.7em;margin:0 .035em}
+.monogram,.final-monogram{font-family:"Nombres",Georgia,serif;color:var(--gold-on-paper);letter-spacing:-.06em}
+.monogram{font-size:32px}
+.final-monogram{font-size:35px}
+.calendar-toggle{background:#56603a;border-color:#56603a}
+.slot{background:linear-gradient(#30391e,#4c5732)}
+.cover-date{color:#ebd3a1}
+.photo{background-size:cover,100% 300%;background-position:center,center;background-repeat:no-repeat;filter:grayscale(1)}
+.photo-1{background-image:url("assets/foto-1.jpg"),url("assets/memories.png");background-position:center,center top}
+.photo-2{background-image:url("assets/foto-2.jpg"),url("assets/memories.png");background-position:center,center center}
+.photo-3{background-image:url("assets/foto-3.jpg"),url("assets/memories.png");background-position:center,center bottom}
+.portrait.photo-cover{background-image:url("assets/portada.jpg"),url("assets/memories.png");background-size:cover,auto 300%!important;background-position:center,center top}
