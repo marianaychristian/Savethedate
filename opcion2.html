@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#515b37">
+<title>Mariana & Christian | Save the Date</title>
+<meta name="description" content="29 de mayo de 2027 · Barranquilla, Colombia">
+<style>
+@font-face{font-family:Wedding;src:url('opcion2-fuente.ttf') format('truetype');font-style:italic;font-display:swap}
+:root{--olive:#566044;--olive-dark:#343e2a;--cream:#f6eee1;--gold:#ebd19c;--ink:#4c5139;--bronze:#88672b}
+*{box-sizing:border-box}html{background:var(--olive-dark);color:var(--cream);font-family:Georgia,serif}
+body{margin:0;background:radial-gradient(ellipse at 50% 16%,#778363 0%,#566044 45%,#343e2a 100%);background-attachment:fixed;min-height:100svh}
+button,a{font:inherit;-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid #e6d39f;outline-offset:5px}[hidden]{display:none!important}
+main{min-height:100svh;max-width:490px;margin:auto;display:flex;align-items:center;justify-content:center;padding:32px 20px;text-align:center}
+.screen{width:100%}.screen.enter{animation:fade .65s both}
+.eyebrow{font-size:12px;letter-spacing:.26em;margin:0 0 18px;color:#f1dfbb}
+.cover h1{font:italic 400 clamp(43px,11vw,57px)/.95 Wedding,Georgia,serif;color:var(--gold);margin:0 0 32px;letter-spacing:-.035em}
+.cover h1 span{font-size:.68em}
+.envelope-button{position:relative;display:block;width:100%;border:0;background:none;padding:0;color:inherit;filter:drop-shadow(0 14px 17px #20261688);transition:transform .35s}
+.envelope-button:hover{transform:translateY(-3px)}
+.envelope-button img{display:block;width:100%;height:auto}
+.envelope-button.opening{animation:open-away .85s ease-in-out forwards}
+.instruction{font-size:16px;font-style:italic;margin:12px 0 27px}.mini-date{font-size:14px;letter-spacing:.2em;color:#e6cfa0}
+.revealed{padding:12px 0}.reveal-title{font:italic 400 36px/1 Wedding,Georgia,serif;color:var(--gold);margin:0 0 18px}
+.composition{position:relative;isolation:isolate;margin:8px auto 20px;width:100%;aspect-ratio:.93;max-width:420px}
+.open-back{position:absolute;left:1%;right:1%;bottom:2%;height:44%;background:linear-gradient(145deg,#e4d5bb,#eee3d0);border-radius:3px;box-shadow:0 18px 28px #202a1a55}
+.open-flap{position:absolute;left:1%;right:1%;bottom:44%;height:27%;background:linear-gradient(0deg,#e0d1b8,#f6eee0);clip-path:polygon(0 100%,50% 0,100% 100%);filter:drop-shadow(0 -2px 2px #8c7b5366)}
+.open-front{position:absolute;z-index:5;left:1%;right:1%;bottom:2%;height:44%;background:linear-gradient(135deg,#f4eadb,#f8f1e5 50%,#e8d8bd);clip-path:polygon(0 0,50% 53%,100% 0,100% 100%,0 100%);border-radius:3px;box-shadow:inset 0 -15px 30px #baa17c25}
+.open-front:after{content:"";position:absolute;inset:0;background:linear-gradient(15deg,#eadcc6,#fbf4e8);clip-path:polygon(0 100%,50% 42%,100% 100%)}
+.pearl{position:absolute;z-index:6;left:50%;bottom:18%;width:10%;aspect-ratio:1;transform:translate(-50%,50%);border-radius:50%;background:radial-gradient(circle at 38% 28%,#fff 0%,#eee6d5 33%,#cbbba1 67%,#f2eada 85%);border:2px solid #b29a67;box-shadow:0 2px 7px #75614166,inset 0 0 3px #fff}
+.polaroid{position:absolute;z-index:2;width:47%;left:5%;top:6%;transform:translateY(55%) rotate(-9deg);background:#fffdf8;padding:7px 7px 14px;box-shadow:0 4px 9px #28271b55;opacity:0;animation:photo-rise 1.1s .25s cubic-bezier(.22,.7,.24,1) forwards}
+.polaroid img{display:block;width:100%;aspect-ratio:.78;object-fit:cover;object-position:center;filter:grayscale(1)}
+.stationery{position:absolute;z-index:3;right:3%;top:11%;width:57%;height:63%;background:radial-gradient(ellipse at center,#fffaf0,#f4e6d0);border:1px solid #b79d68;border-radius:48% 48% 6px 6px / 27% 27% 6px 6px;box-shadow:0 5px 10px #30311d44,inset 0 0 0 5px #f6ead5,inset 0 0 0 6px #b79d68;padding:17px 11px;color:var(--ink);transform:translateY(50%) rotate(5deg);opacity:0;animation:card-rise 1.1s .4s cubic-bezier(.22,.7,.24,1) forwards}
+.card-monogram{font:italic 23px/1 Wedding,Georgia,serif;color:var(--bronze);margin:3px 0 6px}
+.card-label{font-size:10px;letter-spacing:.12em;margin:0 0 7px;text-transform:uppercase}
+.card-date{font:italic 36px/.85 Wedding,Georgia,serif;color:var(--bronze);margin:9px 0 6px}
+.card-month{font-size:11px;letter-spacing:.08em;margin:0}
+.card-place{font-size:12px;line-height:1.2;margin:10px 0 0}
+.wedding-info{margin:0 auto;width:100%;max-width:380px;opacity:0;animation:fade .8s 1.15s forwards}
+.names{font:italic 400 clamp(34px,8.4vw,44px)/1 Wedding,Georgia,serif;color:var(--gold);margin:0 0 12px;letter-spacing:-.035em}
+.date{font-size:20px;margin:0 0 7px;color:#fff6e7}.city{font-size:17px;margin:0 0 13px;color:#fff6e7}.formal{color:#e1d7bf;font-size:14px;font-style:italic;margin:0 0 24px}
+.calendar{background:#f7eddd;color:#465039;border:1px solid #c0aa7a;border-radius:4px;padding:15px 18px;width:100%;font-size:16px;box-shadow:0 4px 8px #202a1a55}
+.links{display:flex;flex-direction:column;gap:8px;margin-top:10px}.links a{border:1px solid #c2b080;text-decoration:none;color:#fff6e7;padding:12px 10px;border-radius:4px;font-size:15px;background:#29362235}
+.replay{margin-top:20px;background:none;border:0;color:#e8d4a9;font-size:14px;text-decoration:underline;text-underline-offset:4px;padding:4px}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@keyframes open-away{55%{transform:translateY(-5px) scale(1.03);opacity:1}100%{transform:translateY(20px) scale(.96);opacity:0}}@keyframes photo-rise{from{transform:translateY(55%) rotate(-9deg);opacity:0}to{transform:translateY(0) rotate(-9deg);opacity:1}}@keyframes card-rise{from{transform:translateY(50%) rotate(5deg);opacity:0}to{transform:translateY(0) rotate(5deg);opacity:1}}
+@media(max-width:350px){.stationery{padding-top:14px}.card-monogram{font-size:18px}.card-date{font-size:30px}.card-place{font-size:11px}.card-label{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0ms!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="screen cover" id="cover">
+<p class="eyebrow">SAVE THE DATE</p>
+<h1>Mariana <span>&amp;</span> Christian</h1>
+<button class="envelope-button" id="open" aria-label="Abrir el sobre" aria-controls="revealed"><img src="opcion2-sobre.png" alt="Sobre marfil con encaje y sello de perla"></button>
+<p class="instruction">Toca el sobre para abrirlo</p>
+<p class="mini-date">29 · 05 · 2027</p>
+</section>
+<section class="screen revealed" id="revealed" hidden aria-label="Save the Date">
+<h2 class="reveal-title" tabindex="-1" id="revealTitle">¡Nos casamos!</h2>
+<div class="composition">
+<div class="open-flap" aria-hidden="true"></div><div class="open-back" aria-hidden="true"></div>
+<div class="polaroid"><img src="opcion2-foto.jpg" alt="Una fotografía de la pareja"></div>
+<article class="stationery"><p class="card-monogram">M&amp;C</p><p class="card-label">Save the Date</p><p class="card-date">29</p><p class="card-month">MAYO · 2027</p><p class="card-place">Barranquilla<br>Colombia</p></article>
+<div class="open-front" aria-hidden="true"></div><div class="pearl" aria-hidden="true"></div>
+</div>
+<div class="wedding-info"><h2 class="names">Mariana &amp; Christian</h2><p class="date">29 de mayo de 2027</p><p class="city">Barranquilla, Colombia</p><p class="formal">Invitación formal próximamente</p>
+<button class="calendar" id="calendar" aria-expanded="false" aria-controls="links">Agendar en mi calendario</button>
+<div class="links" id="links" hidden>
+<a id="google" target="_blank" rel="noopener">Google Calendar</a>
+<a href="opcion2-fecha.ics" download="Mariana-y-Christian.ics">Apple Calendar (.ics)</a>
+<a id="outlook" target="_blank" rel="noopener">Outlook Calendar</a>
+</div>
+<button class="replay" id="replay">Volver a ver el sobre</button>
+</div></section>
+</main>
+<script>
+const cover=document.getElementById('cover'),revealed=document.getElementById('revealed'),open=document.getElementById('open'),calendar=document.getElementById('calendar'),links=document.getElementById('links');
+let reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+open.addEventListener('click',()=>{if(open.disabled)return;open.disabled=true;open.classList.add('opening');setTimeout(()=>{cover.hidden=true;revealed.hidden=false;revealed.classList.add('enter');window.scrollTo(0,0);document.getElementById('revealTitle').focus({preventScroll:true})},reduced?10:850)});
+calendar.addEventListener('click',()=>{links.hidden=!links.hidden;calendar.setAttribute('aria-expanded',String(!links.hidden));if(!links.hidden)links.scrollIntoView({behavior:reduced?'auto':'smooth',block:'nearest'})});
+document.getElementById('replay').addEventListener('click',()=>{revealed.hidden=true;revealed.classList.remove('enter');links.hidden=true;calendar.setAttribute('aria-expanded','false');cover.hidden=false;open.classList.remove('opening');open.disabled=false;window.scrollTo(0,0);open.focus({preventScroll:true})});
+const title='Boda de Mariana y Christian',place='Barranquilla, Colombia',info='Save the Date. Invitación formal próximamente.';
+document.getElementById('google').href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:title,dates:'20270529/20270530',location:place,details:info});
+document.getElementById('outlook').href='https://outlook.live.com/calendar/0/deeplink/compose?'+new URLSearchParams({path:'/calendar/action/compose',rru:'addevent',subject:title,startdt:'2027-05-29',enddt:'2027-05-30',allday:'true',location:place,body:info});
+</script>
+</body>
+</html>
